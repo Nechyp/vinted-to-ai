@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy — Vinted to AI</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: light-dark(#f8fafc, #121214);
+      --card: light-dark(#ffffff, #1c1c20);
+      --border: light-dark(#e2e8f0, #2c2c32);
+      --text: light-dark(#1e293b, #e4e4e7);
+      --muted: light-dark(#64748b, #a1a1aa);
+      --accent: light-dark(#0d9488, #2dd4bf);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 32px;
+    }
+    h1 { margin-top: 0; font-size: 24px; }
+    h2 { margin-top: 24px; font-size: 16px; color: var(--accent); }
+    p, li { font-size: 14px; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 20px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — Vinted to AI</h1>
+    <p class="meta">Last updated: December 11, 2026</p>
+
+    <p>
+      <strong>Vinted to AI</strong> is a Chrome browser extension that helps users copy publicly visible
+      Vinted item details and listing photos into their clipboard for use with AI assistants.
+      Your privacy matters: this extension has no developer backend servers, no analytics, and no ads.
+    </p>
+
+    <h2>1. What Data Is Processed</h2>
+    <ul>
+      <li>
+        <strong>Vinted Listing Content (temporary, on-device only):</strong> When you open a Vinted item page
+        and use the side panel, the extension reads publicly visible listing details (title, price, attributes,
+        description, seller summary, and photo URLs) from that tab solely to display them in the side panel,
+        copy them to your clipboard, build a local photo collage, or download selected photos at your request.
+        Listing content is never stored permanently and never transmitted to the developer or any third party.
+      </li>
+      <li>
+        <strong>User Settings &amp; Prompt Presets:</strong> Your chosen interface language, theme, text field
+        toggles, collage preferences, and custom prompt presets are saved so your configuration persists across sessions.
+      </li>
+    </ul>
+
+    <h2>2. How Data Is Stored</h2>
+    <p>
+      By default, your settings and custom prompt presets are stored using Chrome's built-in
+      <code>chrome.storage.sync</code> API, which synchronizes your settings across Chrome browsers signed
+      into your Google account via Google's Chrome Sync infrastructure.
+    </p>
+    <p>
+      You can disable Chrome Sync at any time inside the extension's <strong>Settings</strong> panel.
+      When sync is disabled, settings are stored strictly locally on your device via
+      <code>chrome.storage.local</code> and removed from Chrome Sync storage.
+    </p>
+
+    <h2>3. Network Requests &amp; Third-Party Services</h2>
+    <p>
+      The extension does not use analytics, crash reporting, advertising SDKs, or any external developer servers.
+      The only network requests made by the extension go directly from your browser to Vinted's own domains
+      (<code>vinted.*</code> and <code>vinted.net</code>) to fetch listing images for clipboard copying,
+      collage generation, or user-initiated downloads, and (only as a fallback if page data is incomplete)
+      to read the currently open item's details on Vinted.
+    </p>
+
+    <h2>4. Data Sharing &amp; Selling</h2>
+    <p>
+      We do not collect, sell, rent, or share any personal data or browsing history with third parties.
+    </p>
+
+    <h2>5. Data Retention &amp; Deletion</h2>
+    <p>
+      Listing content exists only in temporary browser memory while the side panel is open and is cleared
+      when you load another item or close the panel. Saved preferences remain in Chrome storage until you
+      reset presets in Settings, disable sync, or uninstall the extension (which removes all extension storage).
+    </p>
+
+    <h2>6. Disclaimer</h2>
+    <p>
+      Vinted to AI is an independent tool and is not affiliated with, endorsed by, or sponsored by Vinted,
+      Google, or OpenAI.
+    </p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>
+      If this policy changes in a future version, the updated version will be published at this URL with
+      a revised "Last updated" date.
+    </p>
+
+    <h2>8. Contact</h2>
+    <p>
+      If you have questions about this privacy policy, please contact:
+      <strong>dima.stardeath@gmail.com</strong>
+    </p>
+  </main>
+</body>
+</html>

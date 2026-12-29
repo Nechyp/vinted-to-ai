@@ -22,9 +22,13 @@ Works for **any category** (electronics, gear, apparel, collectibles, and more) 
 
 ## Screenshots
 
-| Single Listing & Side Panel | Multi-View Workflow |
+| Multi-Page Search Scanner & Top Deals | Persistent Single-Listing Side Panel |
 | :---: | :---: |
-| ![Vinted to AI single listing extraction](assets/screenshot-1.png) | ![Vinted to AI pinned side panel workflow](assets/screenshot-2.png) |
+| ![Multi-page catalog scanner to collages, PDF and AI Top Deals](assets/feature-catalog.png) | ![Persistent Chrome side panel with new vs used price comparison](assets/feature-single.png) |
+
+| Real UI — One-Click Listing Extraction | Real UI — Settings, Presets & 20 Languages |
+| :---: | :---: |
+| ![Vinted to AI real extension UI extracting a listing](assets/cws-slide-1.png) | ![Vinted to AI settings, themes and 20 languages](assets/cws-slide-2.png) |
 
 ---
 

@@ -46,7 +46,7 @@
   <main>
     <p style="margin-top: 0;"><a href="./" style="color: var(--accent); text-decoration: none; font-weight: 600;">← Vinted to AI</a></p>
     <h1>Privacy Policy — Vinted to AI</h1>
-    <p class="meta">Last updated: December 11, 2026</p>
+    <p class="meta">Last updated: January 1, 2027</p>
 
     <p>
       <strong>Vinted to AI</strong> is a Chrome browser extension that helps users copy publicly visible
@@ -57,15 +57,17 @@
     <h2>1. What Data Is Processed</h2>
     <ul>
       <li>
-        <strong>Vinted Listing Content (temporary, on-device only):</strong> When you open a Vinted item page
-        and use the side panel, the extension reads publicly visible listing details (title, price, attributes,
-        description, seller summary, and photo URLs) from that tab solely to display them in the side panel,
-        copy them to your clipboard, build a local photo collage, or download selected photos at your request.
-        Listing content is never stored permanently and never transmitted to the developer or any third party.
+        <strong>Vinted Listing &amp; Catalog Content (temporary, on-device only):</strong> When you open a Vinted item page,
+        search/catalog page, homepage feed, seller closet, or favourites list and use the side panel, the extension reads
+        publicly visible listing details (title, price, attributes, description, seller summary, and photo URLs) from that
+        tab solely to display them in the side panel, copy them to your clipboard, build local photo collages/PDFs/JSON exports,
+        or download selected photos at your request. Listing content is never stored permanently and never transmitted to the
+        developer or any third party.
       </li>
       <li>
         <strong>User Settings &amp; Prompt Presets:</strong> Your chosen interface language, theme, text field
-        toggles, collage preferences, and custom prompt presets are saved so your configuration persists across sessions.
+        toggles, collage preferences, preferred AI web assistant (Gemini / ChatGPT / Claude), floating button
+        setting, and custom prompt presets are saved so your configuration persists across sessions.
       </li>
     </ul>
 
@@ -84,11 +86,22 @@
     <h2>3. Network Requests &amp; Third-Party Services</h2>
     <p>
       The extension does not use analytics, crash reporting, advertising SDKs, or any external developer servers.
-      The only network requests made by the extension go directly from your browser to Vinted's own domains
+      By default, network requests go directly from your browser to Vinted's own domains
       (<code>vinted.*</code> and <code>vinted.net</code>) to fetch listing images for clipboard copying,
       collage generation, or user-initiated downloads, and (only as a fallback if page data is incomplete)
       to read the currently open item's details on Vinted.
     </p>
+    <p>
+      If you explicitly opt into Web Account Push and grant the corresponding optional host permission:
+    </p>
+    <ul>
+      <li>
+        <strong>Web Account Push (optional, no API keys):</strong> When you connect Gemini, ChatGPT, or Claude
+        and click <em>Add to prompt</em>, the extension inserts the listing text and photo collage directly into
+        your own logged-in <code>gemini.google.com</code>, <code>chatgpt.com</code>, or <code>claude.ai</code>
+        browser tab. No API keys are requested or stored, and nothing is sent to any developer server.
+      </li>
+    </ul>
 
     <h2>4. Data Sharing &amp; Selling</h2>
     <p>
@@ -105,7 +118,7 @@
     <h2>6. Disclaimer</h2>
     <p>
       Vinted to AI is an independent tool and is not affiliated with, endorsed by, or sponsored by Vinted,
-      Google, or OpenAI.
+      Google (Gemini), OpenAI (ChatGPT), or Anthropic (Claude).
     </p>
 
     <h2>7. Changes to This Policy</h2>

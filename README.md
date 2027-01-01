@@ -4,11 +4,12 @@
 
 # Vinted to AI
 
-**Extract any Vinted listing — or scan entire search pages — into AI-ready text, JSON, collages, and PDFs in one click.**
+**Send any Vinted listing — or mass-scan entire search pages and live feeds — straight into Gemini, ChatGPT, or Claude with zero API keys.**
 
-Works for **any category** (electronics, gear, apparel, collectibles, and more) directly from a persistent Chrome side panel.
+Also works cleanly **without any AI setup**: instant **Copy listing text**, **Copy photos**, numbered contact sheets, compact **JSON**, and multi-page **PDF** export across **20 languages**.
 
-[![Manifest V3](https://img.shields.io/badge/Chrome-Manifest%20V3-0d9488?style=flat-square&logo=googlechrome&logoColor=white)](https://nechyp.github.io/vinted-to-ai/)
+[![Version](https://img.shields.io/badge/Version-3.0-0d9488?style=flat-square)](https://github.com/Nechyp/vinted-to-ai)
+[![Manifest V3](https://img.shields.io/badge/Chrome-Manifest%20V3-00796f?style=flat-square&logo=googlechrome&logoColor=white)](https://nechyp.github.io/vinted-to-ai/)
 [![Languages](https://img.shields.io/badge/Languages-20-14b8a6?style=flat-square)](#supported-domains--languages)
 [![Privacy](https://img.shields.io/badge/Backend-Zero%20Servers-22c55e?style=flat-square)](https://nechyp.github.io/vinted-to-ai/privacy-policy.html)
 [![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-ff5e5b?style=flat-square&logo=kofi&logoColor=white)](https://ko-fi.com/nechypg)
@@ -20,52 +21,58 @@ Works for **any category** (electronics, gear, apparel, collectibles, and more) 
 
 ---
 
-## Screenshots
+## Screenshots (v3.0)
 
-| Multi-Page Search Scanner & Top Deals | Persistent Single-Listing Side Panel |
+| One-Click Listing Push & Floating Button | Universal Mass Scanner & AI Top Deals |
 | :---: | :---: |
-| ![Multi-page catalog scanner to collages, PDF and AI Top Deals](assets/feature-catalog.png) | ![Persistent Chrome side panel with new vs used price comparison](assets/feature-single.png) |
+| ![Send any Vinted listing to AI in one click](assets/cws-slide-1.png) | ![Mass-scan search pages and live feeds into JSON, PDF and AI Top Deals](assets/feature-catalog.png) |
 
-| Real UI — One-Click Listing Extraction | Real UI — Settings, Presets & 20 Languages |
+| Manual-First Copy or Connected AI (Dark & Light) | Side-by-Side AI Chat Workflow |
 | :---: | :---: |
-| ![Vinted to AI real extension UI extracting a listing](assets/cws-slide-1.png) | ![Vinted to AI settings, themes and 20 languages](assets/cws-slide-2.png) |
+| ![Manual copy or 1-click AI push across dark and light themes](assets/feature-single.png) | ![Vinted to AI pinned alongside Gemini, ChatGPT and Claude](assets/cws-slide-3.png) |
+
+| Connect AI Modal, Settings & 20 Languages |
+| :---: |
+| ![Connect Gemini, ChatGPT, Claude modal and Settings in 20 languages](assets/cws-slide-2.png) |
+
+---
+
+## What's New in v3.0
+
+- **One-Click Web AI Push (No API Keys)** — connect your own logged-in **Gemini**, **ChatGPT**, or **Claude** tab via strictly optional host permissions (`optional_host_permissions`). Insert prompt + listing details + photos (or real catalog JSON + JPG/PDF sheets) straight into the chat box.
+- **Floating "Add to prompt" Button** — sleek Shadow-DOM pill on Vinted item pages that opens the side panel and prepares your AI message in one click (toggleable in Settings).
+- **Redesigned Manual-First UI** — calm, WCAG-readable Dark & Light themes with clear **Copy listing text** and **Copy photos (N)** buttons right at the top (no "collage" jargon, no AI connection required), plus a clean collapsible **AI prompt** drawer for viewing, editing, and copying prompts anytime.
+- **Universal Mass Scanner (Pages & Live Feeds)** — works across `/catalog` searches, categories (electronics, designer, home, sports, etc.), brands, **homepage feeds** (`vinted.de/`, `vinted.fr/`, …), **seller closets** (`/member/...`), and **favourites**. Includes:
+  - Top **`Single item` | `Page scan (N)`** mode switcher (keeps scanned results when inspecting items)
+  - Auto-detection of **Pages** vs **Live feed** (auto-scroll + Load more)
+  - Quick span buttons (`1`, `3`, `5`, `10`, `15`) and **`+ Scan N more`** append mode
+  - Interactive **Collected listings** preview list with thumbnails, click-to-open, and `×` exclude (auto-renumbers `#idx`)
+  - Real file attachments (`vinted_catalog.json` + JPG sheets or auto-split 12-page PDFs) — never dumps giant JSON text into the chat box.
 
 ---
 
 ## Features
 
 ### 1. Single Listing Mode (`/items/...`)
-- **Persistent Side Panel** — stays open while you switch from Vinted to Gemini, ChatGPT, or any AI chat.
-- **Complete Listing Summary** — extracts title, base price + Buyer Protection total, status, attributes, seller rating/reviews/location, likes/views, description, and direct link.
-- **One-Click Photo Collage** — stitches selected listing photos into a numbered grid (`#1`, `#2`, …) with full-frame (no crop) or square-fill options and copies it straight to your clipboard.
-- **Individual Photo Copy & Bulk Download** — copy full-size photos individually with persistent `✓` markers or download selected photos to a local folder.
+- **Persistent Side Panel** — stays open while switching between Vinted and Gemini, ChatGPT, or Claude.
+- **Clean Listing Details** — extracts title, base price + Buyer Protection total, status, attributes, seller rating/reviews/location, favourites/views, description, and direct link.
+- **Copy Photos & Individual Image Copy** — copy selected photos as one crisp image, click any thumbnail to copy it separately (with distinct copy-done badge), or download all selected photos.
+- **AI Prompt Drawer** — pick built-in deal-finding presets or edit and copy your custom prompt right below the main actions.
 
-### 2. Catalog / Search Scanner Mode (`/catalog`, `/brand/`, `/member/`)
-- **Flexible Page-Range Scanning** — pick any range (`From` – `To`) with quick-span pills (`+1`, `+3`, `+5`, `+10`), live progress bar, auto-navigation, and instant **Stop** control.
-- **Instant Local Filtering & Sorting** — filter by min/max price, minimum favourites, **New only (NWT/NWOT)**, and include/exclude keywords with active filter counter and one-click Reset; sort by likes, price, or condition and inspect top brands.
-- **Separate Prompt & JSON Workflow** — copy the AI prompt with one click and download a clean, compact JSON file to attach alongside your collages.
-- **Contact-Sheet Collages & Multi-Page PDF** — copy numbered sheets (`3×3`, `4×4`, `5×5`, `6×5`, or Auto) straight to the clipboard as PNG, export all sheets as a **multi-page PDF** (auto-split into 12-page parts, zero external libraries), save individual JPG sheets, or batch-download item cover photos.
+### 2. Mass Page & Feed Scanner Mode
+- **Flexible Collection** — pick any page range (`From` – `To`), quick spans (`1–15`), or infinite-scroll batches, with live progress and instant **Stop**.
+- **Instant Local Filters & Sorting** — min/max price, minimum likes, **New only (NWT/NWOT)**, include/exclude keywords, top brands summary, and sorting by likes, price, or condition.
+- **AI-Ready Exports** — **Copy prompt / Copy listings**, **Save JSON**, **Save PDF** (zero-dependency multi-page builder, split at 12 sheets / 15 MiB), **Save sheets (JPG)**, clickable clipboard sheets, and batch cover-photo download.
 
-### 3. Universal Deal-Finding Prompts
-Built-in prompts work for **any product category** (electronics, outdoor gear, cameras, clothing, collectibles, tools, etc.) and focus on spotting standout deals:
-- **Top deals** — rank the 5–10 most rewarding picks, compare listing price vs. approximate **NEW retail** and typical **USED** market prices, highlight key pros (quality, specs/materials, condition), and flag risks.
-- **Best flips** — evaluate resale margin, liquidity, and demand with realistic resale ranges.
-- **Best value** — group personal-use picks by budget tier.
-- **Worth buying?** / **Resell** / **Questions for seller** (single listing) — plus full custom preset creation, editing, and deletion.
+### 3. Universal Multi-Category Deal Prompts
+Built-in prompts work for **any category** (electronics, cameras, gear, apparel, collectibles, tools, and more):
+- **Top deals** — ranks standout picks, compares listed price against approximate **NEW retail** and typical **USED** market prices, highlights quality/specs/condition pros, and flags risks.
+- **Best flips** / **Best value** / **Worth buying?** / **Resell** / **Questions for seller** — plus full custom preset management in Settings.
 
 ### 4. Privacy-First & Customizable
-- **Zero Backend, Zero Analytics** — runs entirely inside your browser; no developer servers, no ads, no tracking.
-- **Sync or Local-Only Storage** — sync preferences via your Chrome account, or toggle sync off in Settings to keep everything strictly local on your device.
-- **Modern UI** — clear `1 → 2 → 3` step cards, intuitive icon buttons, smooth filter accordion, pill switches, and **System / Dark / Light** themes.
-
----
-
-## How to Use
-
-1. Open any **Vinted listing** (`.../items/12345...`) or **search/catalog page**.
-2. Click the **Vinted to AI** icon in your Chrome toolbar to open the side panel.
-3. For a **single listing**: choose a prompt preset, switch to Gemini / ChatGPT, and paste text + collage (or individual photos).
-4. For a **search page**: set the page range (`From` – `To`), click **Scan**, optionally filter results, then copy the prompt and attach the downloaded **PDF** (or JPG sheets) + **JSON** in your AI chat.
+- **Zero Backend, Zero Analytics, Zero Ads** — runs strictly inside your browser.
+- **Optional Permissions Only** — AI web domains are requested only when you connect a provider.
+- **Sync or Local-Only Storage** — toggle Chrome Sync off in Settings to keep everything strictly on your device.
 
 ---
 
@@ -80,7 +87,7 @@ Built-in prompts work for **any product category** (electronics, outdoor gear, c
 ## Privacy
 
 Read the full [Privacy Policy](https://nechyp.github.io/vinted-to-ai/privacy-policy.html).
-In short: Vinted to AI only reads public listing pages you open, stores no listing content permanently, runs no external servers, and uses zero tracking or ads.
+In short: Vinted to AI only reads public listing pages you open, stores no listing content permanently, requests no API keys, runs no external servers, and uses zero tracking or ads.
 
 ---
 
@@ -95,6 +102,6 @@ Vinted to AI is completely free and ad-free. If it saves you time or helps you s
 
 ## Disclaimer
 
-Vinted to AI is an independent utility and is not affiliated with, sponsored by, or endorsed by Vinted, Google (Gemini), or OpenAI (ChatGPT).
+Vinted to AI is an independent utility and is not affiliated with, sponsored by, or endorsed by Vinted, Google (Gemini), OpenAI (ChatGPT), or Anthropic (Claude).
 
 **Contact:** [dima.stardeath@gmail.com](mailto:dima.stardeath@gmail.com) · [GitHub Issues](https://github.com/Nechyp/vinted-to-ai/issues)
